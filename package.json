@@ -67,7 +67,7 @@
     "timing-safe",
     "key-derivation"
   ],
-  "author": "Dennis Richter <crypto.shelf@richterdennis.de>",
+  "author": "Dennis Richter",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/richterdennis/crypto-shelf/issues"
